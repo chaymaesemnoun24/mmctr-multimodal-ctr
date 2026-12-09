@@ -6,7 +6,7 @@ Python · PyTorch · FuxiCTR · Kaggle (GPU T4 x2) · BERT · CLIP · InfoNCE ·
 
 ## 🎥 Vidéo de présentation
 
-**[▶ Regarder la vidéo de présentation](LIEN_DE_LA_VIDEO)**
+**[▶ Regarder la vidéo de présentation]([LIEN_DE_LA_VIDEO](https://drive.google.com/file/d/1s3ILGyJdfFFB1-EnUJV--kWDde_h0Ivp/view?usp=sharing))**
 
 ## Table des matières
 
