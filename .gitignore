@@ -1,0 +1,16 @@
+# Données (trop lourdes pour GitHub)
+data/
+*.parquet
+*.npz
+*.npy
+*.zip
+
+# Modèles entraînés et sorties
+checkpoints/
+*.model
+*.pt
+*.pth
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
